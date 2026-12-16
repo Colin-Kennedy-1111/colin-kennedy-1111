@@ -18,7 +18,7 @@
 - Owning features end‑to‑end: design → build → deploy → iterate
 
 ## Products 
-**FDC4U** — one of 3 primary developers  
+**FDC4U** — one of two primary developers  
 - Used by **hundreds** of engineers  
 - Automates large chunks of manual workflow
 
